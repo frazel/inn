@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Online Inn — Bear Skins</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1b0033, #05000b);
+      color: #f5eaff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 800px;
+      padding: 20px;
+      border-radius: 16px;
+      background: rgba(0,0,0,0.55);
+      box-shadow: 0 0 25px rgba(120,0,200,0.6);
+    }
+
+    h1 {
+      margin-top: 0;
+      text-align: center;
+      letter-spacing: 0.03em;
+    }
+
+    #login-section,
+    #wallet-section {
+      margin-top: 18px;
+    }
+
+    button {
+      padding: 12px 18px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 700;
+      color: white;
+      background: linear-gradient(135deg, #8200ff, #b300ff);
+      box-shadow: 0 6px 18px rgba(150,0,255,0.5);
+    }
+
+    button:hover {
+      transform: scale(1.03);
+    }
+
+    #wallet-name {
+      font-size: 18px;
+      margin-top: 10px;
+      font-weight: 700;
+    }
+
+    #nft-list {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 14px;
+    }
+
+    .nft-card {
+      padding: 10px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      text-align: center;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="app">
+    <h1>🐻 The Online Inn — Bear Skins</h1>
+
+    <div id="login-section">
+      <p>Connect your WAX wallet to get started.</p>
+
+      <!-- Right now fake login — we'll wire WAX Cloud + Anchor later -->
+      <button id="connect-btn">Connect Wallet</button>
+    </div>
+
+    <div id="wallet-section" style="display:none;">
+      <div id="wallet-name"></div>
+
+      <h3>Your NFTs (placeholder)</h3>
+      <div id="nft-list"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
